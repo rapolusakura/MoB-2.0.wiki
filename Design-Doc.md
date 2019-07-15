@@ -65,3 +65,5 @@ MoB is a service that delivers mail and commerce in a zero-carbon way. The websi
 - employer: String
 - defaultOrigin: String
 - defaultDest: String
+- isAdmin: Boolean
+- dateCreated: Date
