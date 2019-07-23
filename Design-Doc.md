@@ -12,16 +12,14 @@ MoB is a service that delivers mail and commerce in a zero-carbon way. The websi
 - destAddress: String
 
 ## DB Schema
-### Bikers Schema
-- bikers: [Biker]
-- availableBikers: [Bikers]
+### Available Bikers Schema
+- availableToday: [Bikers]
+- availableTomorrow: [Bikers]
 
 ### Biker Schema
-- contactName: String
-- contactNumber: Number
+- name: String
+- phoneNumber: Number
 - numCurrentOrders: Number
-- isAvailableTomorrow: Boolean
-- isAvailableToday: Boolean
 
 ### Order Schema
 - orderNum: Number
@@ -43,14 +41,16 @@ MoB is a service that delivers mail and commerce in a zero-carbon way. The websi
 - destAddress: String
 - destDistrict: String
 - destPhoneNumber: Number
-- orderDate: Date
+- timestampe: Date
 - assignedMessenger: Biker
 - kgOfC02Saved: Number
 - typeOfRate: enum (e-commerce, enterprise, express, juntoz)
+- deliveryStatus: enum (outgoing, pending, completed)
+
  
 ### Company Schema
 - approvedEmployees: [User]
-- RUC: String
+- RUC: Number
 - pastOrders: [Order]
 - typeOfRate: enum (e-commerce, enterprise, express, juntoz)
 - companyName: String
@@ -59,7 +59,6 @@ MoB is a service that delivers mail and commerce in a zero-carbon way. The websi
 - isVerified: Boolean
 - name: String
 - phoneNumber: Number
-- username: String
 - password: String
 - email: String
 - employer: String
